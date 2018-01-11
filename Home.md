@@ -45,7 +45,7 @@ Ho iniziato con un box al quale ho aggiunto dei "buchi" di riferimento. Ho comin
 ## **8.**
 Ho aggiungo il manico ed ho modificato l'altezza (selezionando solo i vertici inferiori) della parte con i buchi della paletta, perchè manico e parte con i buchi hanno una diversa altezza.
 
-https://github.com/rossieleonora/labmod17_ex1/blob/master/img/tutorial/10.PNG
+![](https://github.com/rossieleonora/labmod17_ex1/blob/master/img/tutorial/10.PNG)
 
 ## **9.**
 Ho modificato l'inclinazione della paletta utilizzando i comandi muovi e ruota, seguendo l'immagine di riferimento.
